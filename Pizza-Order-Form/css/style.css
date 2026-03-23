@@ -1,0 +1,52 @@
+*{
+	margin:0;
+	font-family: "Oswald", sans-serif;
+}
+
+.home{
+ 	background-image:url("../image/pizza-banner.png");
+	bacground-repeat: no-repeat;
+	background-size:cover;
+	width:100vw;
+	height:100vh;
+	margin:0;
+}
+
+.hero{
+	display:flex;
+	justify-content:flex-start;
+	align-contents: center;
+	margin:90px;
+	padding:20px;
+}
+
+h1{
+	display: flex;
+	flex-direction:column;
+	justify-content:flex-start;
+	align-items: flex-start;
+	color:white;
+	margin-bottom: 10px;
+}
+
+.small{
+	font-size: 50px;
+}
+
+.red{
+	font-weight:900;
+	font-size: 90px;
+	color:red;
+}
+
+
+button{
+	background-color: red;
+	border: transparent;
+	border-radius: 30px;
+	color: white;
+	font-family: "Oswald", sans-serif;
+	font-size: 20px;
+	padding: 10px 30px;
+	cursor: pointer;
+}
